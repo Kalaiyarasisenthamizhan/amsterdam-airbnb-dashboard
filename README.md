@@ -1,4 +1,4 @@
-# amsterdam-airbnb-dashboard
+# Amsterdam Airbnb Dashboard
 
 ## Finding Underpriced Airbnb Stays and Seasonal Demand Patterns in Amsterdam
 
