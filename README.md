@@ -124,9 +124,13 @@ The Power BI report is organised into four analytical pages.
 This page provides a high-level view of the listings and their
 distribution.
 
+![Pricing and Seasonal Overview Dashboard](screenshots/Page1.png)
+
+
 Key elements: - Total listings and average price. - Total review
 count. - Room availability. - Listings by neighbourhood. - Room type
 distribution. - Listings by price category.
+
 
 ### 2. Price and Neighbourhood
 
