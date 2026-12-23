@@ -11,30 +11,6 @@ patterns.
 
 ------------------------------------------------------------------------
 
-## Author & Project Details
-
-  -----------------------------------------------------------------------
-  Field                               Details
-  ----------------------------------- -----------------------------------
-  **Student Code**                    `AF05364352`
-
-  **Student Name**                    Kalaiyarasi S
-
-  **Training Organization**           `Anudip Foundation`
-
-  **Course**                          `Data & Business Analytics`
-
-  **Project Name**                    From Listings to Revenue -- Finding
-                                      Underpriced Airbnb Stays and
-                                      Seasonal Demand Patterns in
-                                      Amsterdam
-  -----------------------------------------------------------------------
-
-> **Before publishing:** Replace the three bracketed placeholders above
-> with your official student code, training organization, and course
-> details.
-
-------------------------------------------------------------------------
 
 ## Project Overview
 
@@ -254,5 +230,15 @@ before publishing screenshots or the Power BI file as an Amsterdam
 dashboard.
 
 ------------------------------------------------------------------------
+
+## Author & Project Details
+
+| Field | Details |
+|---|---|
+| **Student Code** | `AF05364352` |
+| **Student Name** | Kalaiyarasi S |
+| **Training Organization** | Anudip Foundation |
+| **Course** | Data & Business Analytics |
+| **Project Name** | From Listings to Revenue – Finding Underpriced Airbnb Stays and Seasonal Demand Patterns in Amsterdam |
 
 *Created as a student data analytics project by Kalaiyarasi S.*
