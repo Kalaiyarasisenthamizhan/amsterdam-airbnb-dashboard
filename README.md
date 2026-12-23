@@ -136,6 +136,8 @@ distribution. - Listings by price category.
 
 This page explores how prices vary across locations and over time.
 
+![Price and Neighbourhood Dashboard](screenshots/Page2.png)
+
 Key elements: - Maximum price. - Count of listings with unknown price. -
 Price by neighbourhood. - Price by month. - Geographic map of listings.
 
@@ -144,6 +146,8 @@ Price by neighbourhood. - Price by month. - Geographic map of listings.
 This page examines host activity and the distribution of accommodation
 types.
 
+![Hosts and Room Types Dashboard](screenshots/Page3.png)
+
 Key elements: - Total number of hosts. - Occupancy by room type. - Hosts
 by room type and season. - Month-wise room type patterns. - Listings by
 room type.
@@ -151,6 +155,8 @@ room type.
 ### 4. Availability and Reviews
 
 This page brings together availability and guest feedback indicators.
+
+![Availability and Reviews Dashboard](screenshots/Page4.png)
 
 Key elements: - Available room types. - Number of reviews. - Listings by
 availability status. - Listings by review category. - Neighbourhood
