@@ -23,9 +23,6 @@ make neighbourhood-level patterns easier to understand.
   **Tools**                   MySQL, Microsoft Power BI
   **Dataset Source**          Inside Airbnb -- Amsterdam
 
-> **Before publishing:** Replace the bracketed placeholders above with
-> your official student code, training organization, and course name.
-
 ------------------------------------------------------------------------
 
 ## Overview
