@@ -1,244 +1,253 @@
-# Amsterdam Airbnb Dashboard
+# Canal City, Uneven Stays
 
-## Finding Underpriced Airbnb Stays and Seasonal Demand Patterns in Amsterdam
+### Mapping supply, pricing gaps and seasons in Amsterdam's Airbnb market
 
-An interactive data analytics project that explores Airbnb listings in
-Amsterdam to understand pricing patterns, neighbourhood-level
-differences, room types, availability, host activity, and guest reviews.
-The project aims to help hosts compare prices with similar listings,
-identify potential underpriced stays, and understand seasonal demand
-patterns.
+A data analytics project exploring the Amsterdam Airbnb market through
+**MySQL** and **Microsoft Power BI**. The project examines listing
+supply, pricing patterns, room types, seasonality, availability, and
+review activity, with an interactive four-page dashboard designed to
+make neighbourhood-level patterns easier to understand.
 
 ------------------------------------------------------------------------
 
+## Project Information
 
-## Project Overview
+  Field                       Details
+  --------------------------- -------------------------------
+  **Student Code**            `AF05364352`
+  **Student Name**            Kalaiyarasi S
+  **Training Organization**   `Anudip Foundation`
+  **Course**                  `Data & Business Analysis`
+  **Project Name**            Canal City, Uneven Stays
+  **Project Type**            Data Analytics
+  **Tools**                   MySQL, Microsoft Power BI
+  **Dataset Source**          Inside Airbnb -- Amsterdam
 
-Airbnb offers short-term stays across Amsterdam's neighbourhoods.
-Listing prices and demand can vary by location, room type, and season.
-This project brings listing, calendar, review, and neighbourhood data
-together in an interactive Power BI dashboard.
+> **Before publishing:** Replace the bracketed placeholders above with
+> your official student code, training organization, and course name.
 
-The analysis focuses on: - Understanding factors associated with listing
-prices and demand. - Exploring guest satisfaction through review
-information. - Identifying listings that may be underpriced relative to
-comparable stays. - Highlighting areas and periods that may offer hosts
-opportunities to improve revenue. - Showing the distribution of
-short-term rental listings across neighbourhoods.
+------------------------------------------------------------------------
+
+## Overview
+
+Amsterdam's short-term rental market is not evenly distributed across
+neighbourhoods. Listings are concentrated in central areas, entire homes
+form a leading part of the market, some records have missing or
+uncategorised prices, and demand-related activity varies over time.
+
+This project uses Airbnb data to explore these patterns and present them
+in a consolidated Power BI dashboard. The dashboard brings together
+market supply, pricing, host and room-type composition, availability,
+and reviews.
 
 ## Problem Statement
 
-The Airbnb market is large and uneven. Prices, demand, and listing
-characteristics differ across the city, making it difficult for hosts to
-price their properties appropriately. It can also be challenging to
-understand where short-term rentals are concentrated.
+The analysis is guided by the following challenges:
 
-This project uses data analysis and visualisation to make these patterns
-easier to explore.
+-   Airbnb supply is heavily concentrated in central neighbourhoods.
+-   Entire homes dominate the market.
+-   Some listing prices are missing or uncategorised.
+-   Demand-related activity changes considerably from month to month.
+-   Availability and review activity vary across listings and
+    neighbourhoods.
 
 ## Objectives
 
-1.  Analyse factors that influence listing prices and demand.
-2.  Understand guest satisfaction using review data.
-3.  Identify potentially underpriced accommodation listings.
-4.  Explore opportunities for hosts to improve pricing and revenue.
-5.  Examine listing concentration and variation across neighbourhoods.
+-   Understand the distribution of Airbnb listings across Amsterdam
+    neighbourhoods.
+-   Explore room-type composition and the role of entire-home listings.
+-   Examine price patterns and identify missing or unknown price values.
+-   Review monthly and quarterly changes in listing activity.
+-   Explore availability and review patterns by neighbourhood.
+-   Present the findings in an interactive, filterable Power BI
+    dashboard.
 
 ## Dataset
 
-The project presentation identifies **Inside Airbnb** as the data
-source:
+The project uses Amsterdam data from **[Inside
+Airbnb](https://insideairbnb.com/get-the-data/)**.
 
--   **Source:** [Inside Airbnb -- Get the
-    Data](https://insideairbnb.com/get-the-data/)
--   **City:** Amsterdam
--   **Release date stated in the project material:** 16 September 2026
--   **Data files:** Listings, calendar, reviews, and neighbourhoods
+The project presentation identifies these source files:
 
-The dataset is intended to support analysis of listing details, prices,
-availability, host information, reviews, and neighbourhood patterns.
+-   `listings`
+-   `calendar`
+-   `reviews`
+-   `neighbourhoods`
 
-> **Data note:** Use the exact Amsterdam data release and files used in
-> your analysis when reproducing the project. The date above is
-> transcribed from the project presentation.
+Key fields considered include neighbourhood, room type, price,
+availability, reviews, and host information.
 
-## Tools & Technologies
+**Data note:** The source presentation does not specify a dataset
+snapshot date, row counts, or a detailed data dictionary. Refer to the
+downloaded Inside Airbnb files for the exact date and field definitions
+used in your analysis.
+
+## Tools and Technologies
 
   -----------------------------------------------------------------------
   Tool                                Purpose
   ----------------------------------- -----------------------------------
-  **MySQL Workbench**                 Importing, cleaning, querying, and
-                                      exploring the data using SQL
+  **MySQL**                           Store, query, and work with the
+                                      downloaded CSV data
 
-  **Power BI**                        Building interactive dashboards and
-                                      visualising analytical findings
+  **Microsoft Power BI**              Build the data model and
+                                      interactive dashboard
 
-  **CSV files**                       Source format for the Inside Airbnb
-                                      datasets
+  **CSV**                             Source data format
   -----------------------------------------------------------------------
 
-## Project Workflow
+## Workflow
 
-1.  **Collect data** -- Obtain the listings, calendar, reviews, and
-    neighbourhood CSV files.
-2.  **Import data** -- Load the CSV files into MySQL.
-3.  **Clean data** -- Review missing values, correct data types, and
-    standardise price formats.
-4.  **Explore data** -- Use SQL queries to examine pricing,
-    availability, room types, hosts, reviews, and neighbourhood
-    patterns.
-5.  **Build dashboards** -- Create interactive Power BI report pages.
-6.  **Interpret findings** -- Summarise insights and develop
-    data-informed recommendations.
+The project follows this high-level workflow:
 
-## Dashboard Structure
+1.  **Download data** -- Obtain the Amsterdam CSV files from Inside
+    Airbnb.
+2.  **Store and query** -- Load the data into MySQL and explore it with
+    queries.
+3.  **Clean data** -- Address missing values and prepare the data for
+    analysis.
+4.  **Model data** -- Build the data model in Power BI.
+5.  **Build dashboard** -- Create a four-page dashboard covering the
+    main analytical themes.
 
-The Power BI report is organised into four analytical pages.
+## Dashboard Pages
 
-### 1. Pricing and Seasonal Overview
+The Power BI dashboard is organised into four pages.
 
-This page provides a high-level view of the listings and their
-distribution.
+### 1. Market Overview
+
+Provides a high-level view of the Amsterdam Airbnb market:
+
+-   Total listings, average price, and total reviews
+-   Count of available rooms
+-   Listings by neighbourhood
+-   Listings by room type and price category
 
 ![Pricing and Seasonal Overview Dashboard](screenshots/Page1.png)
 
 
-Key elements: - Total listings and average price. - Total review
-count. - Room availability. - Listings by neighbourhood. - Room type
-distribution. - Listings by price category.
+### 2. Pricing
 
+Explores listing prices and their distribution:
 
-### 2. Price and Neighbourhood
+-   Maximum price
+-   Count of null or unknown prices
+-   Price totals by neighbourhood and month
+-   Amsterdam map visual
 
-This page explores how prices vary across locations and over time.
+![Pricing and Seasonal Overview Dashboard](screenshots/Page2.png)
 
-![Price and Neighbourhood Dashboard](screenshots/Page2.png)
-
-Key elements: - Maximum price. - Count of listings with unknown price. -
-Price by neighbourhood. - Price by month. - Geographic map of listings.
 
 ### 3. Hosts and Room Types
 
-This page examines host activity and the distribution of accommodation
-types.
+Examines host and accommodation composition:
 
-![Hosts and Room Types Dashboard](screenshots/Page3.png)
+-   Total hosts and entire-home share
+-   Quarterly volume by room type
+-   Monthly room-type counts
+-   Room-type distribution
 
-Key elements: - Total number of hosts. - Occupancy by room type. - Hosts
-by room type and season. - Month-wise room type patterns. - Listings by
-room type.
+![Pricing and Seasonal Overview Dashboard](screenshots/Page3.png)
+
 
 ### 4. Availability and Reviews
 
-This page brings together availability and guest feedback indicators.
+Summarises availability and review activity:
 
-![Availability and Reviews Dashboard](screenshots/Page4.png)
+-   Availability status breakdown
+-   Review category breakdown
+-   Neighbourhood review ranking
 
-Key elements: - Available room types. - Number of reviews. - Listings by
-availability status. - Listings by review category. - Neighbourhood
-review ranking.
+![Pricing and Seasonal Overview Dashboard](screenshots/Page4.png)
 
-## Expected Outcomes
 
-The project is intended to make it easier to: - Compare a listing's
-price with similar accommodation. - Identify peak and low-demand
-periods. - Locate neighbourhoods with high concentrations of rentals. -
-Explore guest review patterns and areas where listing quality may
-improve. - Support more informed pricing decisions by hosts and clearer
-short-term rental planning.
+## Key Observations
 
-## Repository Structure
+The project presentation highlights these findings:
 
-A suggested GitHub repository layout is shown below. Adjust the folder
-and file names to match the files you actually publish.
+-   Listings cluster in central neighbourhoods.
+-   Entire homes are the leading room type.
+-   Missing prices limit pricing visibility, so price visuals should be
+    read with care.
+-   Monthly changes show clear seasonality in demand.
 
-``` text
-airbnb-amsterdam-analytics/
-├── README.md
-├── data/
-│   ├── listings.csv
-│   ├── calendar.csv
-│   ├── reviews.csv
-│   └── neighbourhoods.csv
-├── sql/
-│   └── analysis_queries.sql
-├── powerbi/
-│   └── airbnb_amsterdam_dashboard.pbix
-├── screenshots/
-│   ├── pricing-seasonal-overview.png
-│   ├── price-neighbourhood.png
-│   ├── hosts-room-types.png
-│   └── availability-reviews.png
-└── docs/
-    └── project-presentation.pdf
-```
-
-Only add files and folders that are part of your actual repository. Do
-not upload raw data unless its licence and sharing terms permit
-redistribution.
-
-## How to Use
-
-1.  Clone or download this repository.
-2.  Obtain the relevant Amsterdam datasets from [Inside
-    Airbnb](https://insideairbnb.com/get-the-data/), if they are not
-    included.
-3.  Import the CSV files into MySQL Workbench.
-4.  Apply the data-cleaning and SQL analysis steps used in the project.
-5.  Open the Power BI `.pbix` report in Power BI Desktop.
-6.  If prompted, update the data-source paths and refresh the report.
-
-**Requirements:** MySQL Workbench, Power BI Desktop, and the project CSV
-datasets.
-
-## Key Considerations
-
--   Confirm that the dataset release matches the one used to build the
-    dashboard.
--   Check missing, unknown, and unusually high price values before
-    drawing conclusions.
--   Treat an "underpriced" listing as a candidate for further
-    comparison, not automatically as a proven revenue opportunity.
--   Review seasonality and neighbourhood differences in context; the
-    dashboard describes patterns in the supplied data and does not by
-    itself establish causation.
--   Respect Inside Airbnb's data terms and applicable privacy
-    requirements when sharing data or derived outputs.
+These are qualitative observations from the project presentation; no
+numerical totals or percentage estimates are stated here.
 
 ## Conclusion
 
-This project combines Airbnb listing, price, availability, host,
-neighbourhood, and review information in a Power BI dashboard. By making
-these dimensions easier to explore together, it aims to support
-better-informed host pricing decisions and a clearer understanding of
-short-term rental patterns in Amsterdam.
+The dashboard brings supply, price, seasonality, availability, and
+review activity into one view. It provides a consolidated way to explore
+Amsterdam's Airbnb market and identify neighbourhood-level patterns that
+may be useful to hosts and city planners.
 
-## Data Source
+## Future Improvements
 
--   [Inside Airbnb -- Get the
-    Data](https://insideairbnb.com/get-the-data/)
+The project presentation identifies the following next steps:
+
+-   Compare median prices across neighbourhoods.
+-   Track seasonality across a longer period using multiple years of
+    data.
+
+Further extensions could include documenting the data snapshot, adding a
+detailed data dictionary, and recording the cleaning and transformation
+rules used in the analysis.
+
+## Data Source and Attribution
+
+-   **Provider:** Inside Airbnb
+-   **Geography:** Amsterdam
+-   **Data portal:**
+    [insideairbnb.com/get-the-data](https://insideairbnb.com/get-the-data/)
+
+The dataset is provided by Inside Airbnb. Please review the provider's
+current terms and attribution guidance before redistributing the
+underlying data.
+
+## Repository Contents
+
+A suggested GitHub repository structure is shown below. Adjust the names
+to match the files you actually publish.
+
+``` text
+canal-city-uneven-stays/
+├── README.md
+├── data/
+│   └── (optional: add source-data instructions; avoid committing large or restricted raw files)
+├── sql/
+│   └── (add MySQL scripts, if available)
+├── powerbi/
+│   └── (add the Power BI .pbix file, if available)
+└── screenshots/
+    └── (add dashboard screenshots, if available)
+```
+
+## How to Explore the Project
+
+1.  Clone or download this GitHub repository.
+2.  Review the dataset source and obtain the relevant Amsterdam CSV
+    files from Inside Airbnb.
+3.  If SQL scripts are included, run them in MySQL after configuring the
+    required database and tables.
+4.  Open the Power BI report (`.pbix`) if it is included.
+5.  If prompted, update the data-source paths or database connection
+    settings to match your environment.
+6.  Use the dashboard filters and visuals to explore the market themes
+    described above.
+
+> The repository structure and exploration steps are a guide. Include
+> the SQL scripts, Power BI report, and screenshots in the repository
+> only if they are part of your actual project submission.
 
 ------------------------------------------------------------------------
 
-## Project Material Verification Note
+## Author
 
-The supplied presentation describes the project and dataset as
-Amsterdam-focused. However, the dashboard screenshots embedded in that
-presentation visibly contain the title **"NYC Airbnb Pricing & Seasonal
-Analysis."** Verify the report title, filters, and underlying city data
-before publishing screenshots or the Power BI file as an Amsterdam
-dashboard.
+**Kalaiyarasi S**\
+Data Analytics Project -- *Canal City, Uneven Stays*
 
 ------------------------------------------------------------------------
 
-## Author & Project Details
-
-| Field | Details |
-|---|---|
-| **Student Code** | `AF05364352` |
-| **Student Name** | Kalaiyarasi S |
-| **Training Organization** | Anudip Foundation |
-| **Course** | Data & Business Analytics |
-| **Project Name** | From Listings to Revenue – Finding Underpriced Airbnb Stays and Seasonal Demand Patterns in Amsterdam |
-
-*Created as a student data analytics project by Kalaiyarasi S.*
+*This README is based on the project presentation supplied with the
+project. Update the author and repository placeholders and add actual
+project assets before publishing to GitHub.*
